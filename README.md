@@ -2,9 +2,9 @@
 
 Funktioniert wie „Hitster“, nur mit klassischer Musik. Man druckt Karten mit QR-Codes, scannt sie mit dem Handy in der Webapp und hört einen 15 Sekunden langen Schnipsel. Dann legt man die Karte an die richtige Stelle der Zeitleiste. Auf der Rückseite stehen Komponist, Kompositionsjahr, Werk und Interpret.
 
-**Spielen:** https://philippgadow.github.io/hitster-klassik/
-**Druckvorlage:** https://philippgadow.github.io/hitster-klassik/druck.html
-**Übersicht & Quellen** (zum Prüfen, enthält die Lösungen): https://philippgadow.github.io/hitster-klassik/uebersicht.html
+**Spielen:** https://annabottlinger.github.io/hitster-klassik/
+**Druckvorlage:** https://annabottlinger.github.io/hitster-klassik/druck.html
+**Übersicht & Quellen** (zum Prüfen, enthält die Lösungen): https://annabottlinger.github.io/hitster-klassik/uebersicht.html
 
 ## So funktioniert's
 

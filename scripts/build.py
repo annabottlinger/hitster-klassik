@@ -27,7 +27,7 @@ import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 API = "https://commons.wikimedia.org/w/api.php"
-UA = "hitster-klassik/1.0 (https://github.com/philippgadow/hitster-klassik)"
+UA = "hitster-klassik/1.0 (https://github.com/annabottlinger/hitster-klassik)"
 AUDIO_EXT = (".ogg", ".oga", ".opus", ".flac", ".wav", ".mp3", ".webm")
 LAENGE = 15  # Sekunden
 CLIP_VERSION = "1"  # erhöhen, wenn sich die ffmpeg-Parameter ändern
